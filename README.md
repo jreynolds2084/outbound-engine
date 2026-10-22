@@ -1,6 +1,6 @@
 # Outbound Beast: core engine
 
-The core of Outbound Beast, the outbound system I built and use in my own enterprise sales work. This repo is the engine:
+The core of Outbound Beast, an outbound system I built and run as a product. This repo is the engine:
 how sequences get written, how nothing sends without a person approving it, how mail goes out, and how bounces and
 replies get read. The web app, scheduler and deployment-specific integrations stay private.
 
