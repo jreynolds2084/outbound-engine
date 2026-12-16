@@ -6,8 +6,6 @@ replies get read. The web app, scheduler and deployment-specific integrations st
 
 Built with Claude Code. TypeScript, Node.js, MySQL through Drizzle ORM, tested with Vitest.
 
-More builds: [james-reynolds-builds.webflow.io](https://james-reynolds-builds.webflow.io)
-
 ## How it works
 
 ```mermaid
